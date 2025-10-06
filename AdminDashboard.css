@@ -1,0 +1,177 @@
+/* -----------------------------
+   Admin Dashboard Container
+------------------------------ */
+.admin-dashboard {
+  padding: 30px 20px;
+  font-family: "Quicksand", sans-serif;
+  background: #f4f7f6;
+}
+
+/* -----------------------------
+   Header
+------------------------------ */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logout-btn {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #4e9081;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #3a6c64;
+}
+
+/* -----------------------------
+   Dashboard Sections
+------------------------------ */
+.dashboard-section {
+  margin-top: 30px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* -----------------------------
+   Add Pet Form
+------------------------------ */
+.add-pet-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.add-pet-form input {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  flex: 1 1 150px;
+}
+
+.add-pet-form button {
+  padding: 8px 15px;
+  border-radius: 8px;
+  border: none;
+  background: #4e9081;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-pet-form button:hover {
+  background: #3a6c64;
+}
+
+/* -----------------------------
+   Search Bar
+------------------------------ */
+.admin-search-bar {
+  width: 200px;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.admin-search-bar:focus {
+  border-color: #4e9081;
+  box-shadow: 0 0 8px rgba(78, 144, 129, 0.3);
+  outline: none;
+}
+
+/* -----------------------------
+   Tables
+------------------------------ */
+.pet-table, .message-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.pet-table th, .pet-table td,
+.message-table th, .message-table td {
+  border: 1px solid #ccc;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+.pet-table th, .message-table th {
+  background: #e6f0ef;
+}
+
+.pet-table tr:nth-child(even),
+.message-table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+/* -----------------------------
+   Action Buttons
+------------------------------ */
+.pet-table button,
+.message-table button {
+  padding: 5px 15px;           /* same for all buttons */
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 5px;
+  font-size: 0.85rem;
+  transition: 0.3s;
+}
+
+.pet-table button {
+  background-color: #4e9081;
+  color: #fff;
+}
+
+.pet-table button:hover {
+  opacity: 0.8;
+}
+
+.message-table button.approve {
+  background-color: #4e9081;
+  color: #fff;
+}
+
+.message-table button.reject {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+.message-table button.approve:hover,
+.message-table button.reject:hover {
+  opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .add-pet-form {
+    flex-direction: column;
+  }
+
+  .admin-search-bar {
+    width: 100%;
+  }
+
+  .pet-table th, .pet-table td,
+  .message-table th, .message-table td {
+    font-size: 0.85rem;
+    padding: 6px 8px;
+  }
+
+  .pet-table button,
+  .message-table button {
+    padding: 4px 10px;
+    font-size: 0.8rem;
+  }
+}
